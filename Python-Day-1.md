@@ -8,7 +8,7 @@ that's it. here print() is a function to print the message enclosed in double qu
 
 Now, lets look at how data will be shown with the message. 
 
-**`dayOfLecture = 1`**
+**`dayOfLecture = 1`** <br/>
 **`print(f" this is day {dayOfLecture } of Python class")`**
 
 
