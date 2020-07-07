@@ -7,7 +7,7 @@ So, its all about input Data and logic we apply to get meaningful data from a pr
 
 So, we need something to saved Data. Here comes the keyword variable.
 
-### <variable>  =  <value>
+**variable  =  value**
 
 this variable will be used in program to access the value stored in memory location. whenever we need data, we need some variable (either value or reference type).
 
