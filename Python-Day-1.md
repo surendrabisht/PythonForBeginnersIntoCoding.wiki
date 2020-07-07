@@ -2,14 +2,14 @@ Python is an interpreted language. Interpreted language means every code will be
 
 Lets write our first program to show "Hello world " on console screen.
 
-`print(" Hello World")`
+**`print(" Hello World")`**
 
 that's it. here print() is a function to print the message enclosed in double quotes  to console screen.
 
 Now, lets look at how data will be shown with the message. 
 
-dayOfLecture = 1
-print(f" this is day {dayOfLecture } of Python class")
+**`dayOfLecture = 1`**
+**`print(f" this is day {dayOfLecture } of Python class")`**
 
 
 
