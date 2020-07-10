@@ -9,10 +9,14 @@ Whenever we want to enable decision making in our program and need to run a part
 
 ### Looping
 
-While Loop
+If we want to perform some sequence of steps multiple times, we can't just copy and paste those lines of code again and again to have them executed N no.of times. <br> Here comes this topic, **Loops**. Loops as name says it runs in a circle i.e checks condition and then run the code and again checks condition and then runs the code and so forth number of times you want a particular code to run. The condition in the loops need to be false to exit out of the loops and run further line of code ahead.
+
+There are 2 ways in python you can use looping: 1.) while loops  2.)for loops
+
+**While Loop**
 
 ![while loop](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/While%20loop.PNG)
 
-For loop
+**For loop**
 
 ![for loop](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/for%20loop.PNG)
