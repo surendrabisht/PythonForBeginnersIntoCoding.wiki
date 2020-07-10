@@ -5,6 +5,7 @@ There are lot of things that should be covered but explaining all those things i
 *  Indentation : Mandatory in python to indicate a block of code.
 * Operators Precedence 
 * Data Type conversion /Type casting
+* use of in print() function \t, \n, \r -- tab, newline, return
 
 
 ![Operators try](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/operators1.jpg)
