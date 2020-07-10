@@ -6,6 +6,14 @@ Whenever we want to enable decision making in our program and need to run a part
 
 ![if elif else ](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/If_Elif_Else_CodeSyntax.PNG)
 
+<br/>
+Now, if **if-condition** is true, then statements inside it are executed and exited from the if-elif-else block.
+         <br/> if not, then it will check if **elif-condition** true, then statements inside it are executed and  program will exit from the block.
+         <br/>     if all above conditions are false, **else** block will execute and program will exit from the block.
+
+
+[https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/06_If_Elif_Else_construct.PNG](if elif else flow image mising)
+     
 
 ### Looping
 
