@@ -4,3 +4,10 @@ There are lot of things that should be covered but explaining all those things i
 *  Arithmetic (+,-,*,/ ,// ,% ,**), Comparison(>,<,>=,<=,==,!=), Assignment(=,<=),  Logical( and ,or , not ), Membership( in, not in ) and Identity (is ,is not )
 *  Indentation : Mandatory in python to indicate a block of code.
 * Operators Precedence 
+* Data Type conversion /Type casting
+
+<br>
+![Operators try](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/operators1.jpg)
+
+
+
