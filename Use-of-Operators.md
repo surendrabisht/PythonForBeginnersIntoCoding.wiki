@@ -6,8 +6,9 @@ There are lot of things that should be covered but explaining all those things i
 * Operators Precedence 
 * Data Type conversion /Type casting
 * use of in print() function \t, \n, \r -- tab, newline, return
+* \ use to escape special characters
 
-
+### Example of use of operators:
 ![Operators try](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/operators1.jpg)
 
 
