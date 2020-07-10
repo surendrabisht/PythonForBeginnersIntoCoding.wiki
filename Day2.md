@@ -3,12 +3,19 @@
 Whenever we want to enable decision making in our program and need to run a part of code on conditional basis, we use if-elif-else constructs. 
 <BR>if this happens,then do this. if this doesn't happen, don't do this. if all the conditions fail , just do this. Such decisions what we make in our daily life can be simulated in programs. 
 
-
 ![if elif else ](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/If_Elif_Else_CodeSyntax.PNG)
+<br>
+### Flow of if-elif-else Contruct
+<br>
+Now, if **if-condition** is true, then statements inside it are executed and exited from the if-elif-else block.
+<br>&nbsp;&nbsp;&nbsp; if not, then it will check if **elif-condition** true, then statements inside it are executed and  program will exit from the block.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if all above conditions are false, **else** block will execute and program will exit from the block.
+<br><br>
+
+![flow diagram](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/06_If_Elif_Else_construct.PNG)
 
 
-[https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/06_If_Elif_Else_construct.PNG](if elif else flow image mising)
-     
+***
 
 ### Looping
 
@@ -23,3 +30,8 @@ There are 2 ways in python you can use looping: 1.) while loops  2.)for loops
 **For loop**
 
 ![for loop](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/for%20loop.PNG)
+***
+
+***
+
+Decision Making (i.e. if else ) and loops are the major building blocks of your program. Do practice a lot of questions before moving ahead.
