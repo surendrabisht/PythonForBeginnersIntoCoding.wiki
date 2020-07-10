@@ -30,8 +30,7 @@ There are 2 ways in python you can use looping: 1.) while loops  2.)for loops
 **For loop**
 
 ![for loop](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/for%20loop.PNG)
-***
 
 ***
 
-Decision Making (i.e. if else ) and loops are the major building blocks of your program. Do practice a lot of questions before moving ahead.
+**NOTE:** Decision Making (i.e. if else ) and loops are the major building blocks of your program. Do practice a lot of questions before moving ahead.
