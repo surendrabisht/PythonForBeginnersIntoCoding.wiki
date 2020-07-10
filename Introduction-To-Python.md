@@ -27,6 +27,15 @@ Comments are written with prefix `#`.
 `print("Welcome! "*3)`
 
 
+**Naming Variables**
+
+Now, as discussed in first page, we need to have alias or a name for any value that we shall reference later in my program. these names to values
+are called variables and type of values stored in these variable decide their data type.
+<br>Let us see how shall we name a variable:
+
+
+ ![variable name rules](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/04_VariableNaming.png)
+
 
 
 
