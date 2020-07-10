@@ -17,12 +17,15 @@ data is stored.
 
 **Data Types:** variable holding value will of some type that helps identify the type of data this variable stores.
  
-int => this denotes integer values. i.e.  no decimal values stored. Number can be positive or negative and the range of values that can be stored 
-        depends on the compiler how much space it allows to save data.
-float  => this denote real values.
-boolean ,etc => this denotes true or false, 0 or 1.
-char => single character. 
-string => combination of characters 
+* int => this denotes integer values. i.e.  no decimal values stored. Number can be positive or negative and the range of values that can be stored 
+        depends on the compiler how much memory it allows to save data.
+* float  => this denote real values.
+* boolean => this denotes true or false, 0 or 1.
+* char => single character. 
+* string => combination of characters 
+
+## Data Types in Python:
+![Python Data Types](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/data%20types.png)
 
 
 
