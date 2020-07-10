@@ -12,5 +12,25 @@ Now, lets look at how data will be shown with the message.
 **`print(f" this is day {dayOfLecture } of Python class")`**
 
 
+## Data Types in Python:
+
+![Python Data Types](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/data%20types.png)
+<br>
+## Comments and Coding Style
+
+Sometimes, if the logic is tricky and you want to inform others about your logic or have doubt that you will remember a big part of logic , you can write comments above the code.
+<br>
+Comments are written with prefix `#`. 
+<br>For Example: <br>
+`# This is a comment telling you that this code will print Welcome! 3 times.`
+<br>
+`print("Welcome! "*3)`
+
+
+
+
+
+
+
 
 
