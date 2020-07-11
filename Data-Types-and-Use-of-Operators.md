@@ -3,6 +3,12 @@
 In below example, `list,dictionary and Tuples` are the non-primitive types i.e. they are derived from primitive types. 
 <BR> All 3 of them, are collection of values.  
 
+Also, you can see a,b,c,...g here are the variables holding some value. 
+<br>So, now you know how we assign values variable.
+
+
+![Variable naming](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/variable%20name.PNG)
+
 ![type of function](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/Type.PNG)
 
 <BR>
