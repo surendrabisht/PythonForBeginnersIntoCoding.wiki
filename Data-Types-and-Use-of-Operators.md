@@ -18,9 +18,9 @@ There are lot of things that should be covered but explaining all those things i
 * Camel casing vs Pascal Casing - Way to name variable, functions and classes.
 *  Arithmetic (+,-,*,/ ,// ,% ,**), Comparison(>,<,>=,<=,==,!=), Assignment(=,<=),  Logical( and ,or , not ), Membership( in, not in ) and Identity (is ,is not )
 *  Indentation : Mandatory in python to indicate a block of code.
-* Operators Precedence 
-* Data Type conversion /Type casting
-* use of in print() function \t, \n, \r -- tab, newline, return
+* Operators Precedence [ BODMAS of programming language]
+* Data Type conversion Or Type casting
+* use of **Escape Sequences** in print() function: **\t, \n, \r** -- tab, newline, return
 * \ use to escape special characters
 
 ### Example of use of operators:
