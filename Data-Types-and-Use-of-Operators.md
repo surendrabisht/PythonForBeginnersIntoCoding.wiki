@@ -16,7 +16,7 @@ Also, you can see a,b,c,...g here are the variables holding some value.
 There are lot of things that should be covered but explaining all those things in these wiki pages I will end up making a book. So, to keep it short do visit some of the points mentioned below and hence we can skip defining these and will be using these directly later on:
 
 * Camel casing vs Pascal Casing - Way to name variable, functions and classes.
-*  Arithmetic (+,-,*,/ ,// ,% ,**), Comparison(>,<,>=,<=,==,!=), Assignment(=,<=),  Logical( and ,or , not ), Membership( in, not in ) and Identity (is ,is not )
+*  Arithmetic (+,-,*,/ ,// ,% ,**), Comparison(>,<,>=,<=,==,!=), Assignment(=,+=,-=,etc),  Logical( and ,or , not ), Membership( in, not in ) and Identity (is ,is not )
 *  Indentation : Mandatory in python to indicate a block of code.
 * Operators Precedence [ BODMAS of programming language]
 * Data Type conversion Or Type casting
