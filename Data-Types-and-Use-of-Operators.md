@@ -9,6 +9,11 @@ Also, you can see a,b,c,...g here are the variables holding some value.
 
 ![Variable naming](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/variable%20name.PNG)
 
+Also, can write multiple assignments in one
+`a,b,c=2,"Surendra",3.4`
+ <br>or<br>
+`a=b=c=4`  i.e. all variables are assigned same value.
+
 ![type of function](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/Type.PNG)
 
 <BR>
