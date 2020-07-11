@@ -6,6 +6,9 @@ String in python is stored internally as below and characters can be accessed us
 
 ![String indexing](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/Indexing%20of%20String.PNG)
 
+***
+
+## Slicing
 Below, we can see the slicing can be done using syntax [:] ,[::]
 
 ![String Slicing](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/String%20Slicing.PNG)
