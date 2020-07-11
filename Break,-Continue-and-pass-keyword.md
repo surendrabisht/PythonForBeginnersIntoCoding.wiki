@@ -38,7 +38,7 @@ Ex. Print 1 to 10 no provided to skip printing digit 5.
 ***
 
 ### pass: 
-this keyword is used when you dont have to write any logic but sytactically logic is need at some point. so using this pass keyword will allow to get the code compiled at runtime. Remember as python uses interpreter, code compiled at time of executed. 
+this keyword is used when you don't have to write any logic but syntactically logic is need at that point. so using this pass keyword will allow to get the code compiled at runtime. Remember as python uses interpreter, code compiled at time of executed. 
 <br> it can be used a placeholder for code that will be written in future
 
 **`for x in [0, 1, 2]:`**<br>
