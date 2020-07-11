@@ -18,6 +18,9 @@ Also, can write multiple assignments in one
 
 <BR>
 
+
+## Points to discover on your own
+
 There are lot of things that should be covered but explaining all those things in these wiki pages I will end up making a book. So, to keep it short do visit some of the points mentioned below and hence we can skip defining these and will be using these directly later on:
 
 * Camel casing vs Pascal Casing - Way to name variable, functions and classes.
