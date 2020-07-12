@@ -28,3 +28,31 @@ Some in-built functions are :
 * dir() -This function will return all the properties and methods, even built-in properties which are default for all object. Basically will get information about the object's functions.
 * help - Get documentation of modules, functions, classes, keywords .
 * range() -function that allows user to generate a series of numbers within a given range. 
+
+
+Function as parameters to functions:
+
+a variable can also point to function. Every function has an address in memory. Want to check? <br>
+`print(function_name)` will give address.
+<br>
+Now variable points to this address. Can be said as variable is a function pointer. Just like Delegates in c# language.
+<br>
+
+One of the instances where function can passed to function can be
+<Br> -> In case you want user to give their custom logic for a part of code in functions you created, so that their code runs as part of your function defined, you can have this implemented.
+
+`def func1():`<br>
+&nbsp;&nbsp;&nbsp;`print("custom logic added to existing function succesfully") `<br>
+<br>
+`def func2(logicToRun):`<br>
+&nbsp;&nbsp;&nbsp;`statement1`<br>
+&nbsp;&nbsp;&nbsp;`logicToRun()`<br>
+&nbsp;&nbsp;&nbsp;`statement2`<br>
+ <br>
+`func2(func1)`
+
+
+  
+
+
+
