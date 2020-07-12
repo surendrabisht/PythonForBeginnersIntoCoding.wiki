@@ -18,7 +18,7 @@ Function can have any combination of these characteristics i.e. can have 1,2,3 a
 <br>
 Inputs to function while we are declaring are the parameters of the function.
 <br>
-passing values to function parameters are called arguments. These arguments are passed while calling the function.
+Passing values to function parameters are called arguments. These arguments are passed while calling the function.
 
 ![function arguments and parameters](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/07_Parameters-vs-Arguments.jpg)
 
