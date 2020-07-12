@@ -12,13 +12,19 @@ Function can have any combination of these characteristics i.e. can have 1,2,3 a
 3. function can process something inside and don't give any output. These functions just do action.
 
 
+***
+### Function parameters and arguments
 
+<br>
+Inputs to function while we are declaring are the parameters of the function.
+<br>
+passing values to function parameters are called arguments. These arguments are passed while calling the function.
 
-
+![function arguments and parameters](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/07_Parameters-vs-Arguments.jpg)
 
 
 
 Some in-built functions are :
-* dir()
-* help
-* range()
+* dir() -This function will return all the properties and methods, even built-in properties which are default for all object. Basically will get information about the object's functions.
+* help - Get documentation of modules, functions, classes, keywords .
+* range() -function that allows user to generate a series of numbers within a given range. 
