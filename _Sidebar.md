@@ -12,4 +12,5 @@
 * [9. File Handling](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/wiki/File-Handling)
 * [10. Exception Handling](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/wiki/Exception-handling)
 * [11. Dig into Collections](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/wiki/List,-Tuples-,Dictionary)
-* [12. lambdas , map, filter and other concepts](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/wiki/Use-of-Iterables,-generators,-map,-filter,-zip,-lambda)
+* [12. Iterators, Generators and list comprehension](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/wiki/Iterator%2C-Iterables%2C-Generators-%26-List-comprehension)
+* [13. lambdas , map, filter and other concepts](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/wiki/Iterator%2C-Iterables%2C-Generators-%26-List-comprehension)
