@@ -32,4 +32,4 @@ form is:
 <br>
 
 ### Conditional List Comprehensions
-_[<expression> for <element> in <iterable> if <condition>]_
+`[<expression> for <element> in <iterable> if <condition>]`
