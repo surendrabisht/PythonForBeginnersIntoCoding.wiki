@@ -15,14 +15,10 @@ Iterator is an object, which allows a programmer to traverse through all the ele
 a collection, regardless of its specific implementation. In Python, an iterator object
 implements two methods, iter() and next().
 
-### Generator: iterators where values are generated on the fly when needed. 
+### Generator: iterators where values are generated on the fly when needed. We use it where we don't want to load all the objects in memory at once and we can load every item one at a time while traversing all the objects. this saved memory.
+<br> Generators are helpful when you need to generate a large collection only once. if you need the same collection, you can just use iterator.
 
-def gen(n):
-   for i in range(n):
-      yield i
-
-for i in gen(9):
-   print
+![Generator](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/generator.png)
 
 
 ***
