@@ -1,9 +1,15 @@
 ### Iterable: 
 
-The built-in function range() is the right function to iterate over a sequence of numbers.
-It generates an iterator of arithmetic progressions
+Iterable are the collections or may be an object which has iterator defined. If any object has iterator defined, it is iterable.<br>
+<br>
+Such objects must have iter function to get iterator for this object. for loop iterates over these objects with help of iterator .<br>
+The built-in function range() is the right function to iterate over a sequence of numbers.It generates an iterator of arithmetic progressions<br>
 
 ### Iterator:
+Iterator is the object on which next function is called by for loop to get the next value it has to pick. <br>
+we can manually also do iteration of a list. <br>
+ex.<br>
+![iterator and iterable](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/blob/master/Images/iterable%20with%20iterator.PNG)
 
 Iterator is an object, which allows a programmer to traverse through all the elements of
 a collection, regardless of its specific implementation. In Python, an iterator object
@@ -12,6 +18,11 @@ implements two methods, iter() and next().
 ### Generator: iterators where values are generated on the fly when needed. 
 
 def gen(n):
+   for i in range(n):
+      yield i
+
+for i in gen(9):
+   print
 
 
 ***
