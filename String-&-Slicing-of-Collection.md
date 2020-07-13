@@ -15,3 +15,14 @@ Below, we can see the slicing can be done using syntax [:] ,[::]
 
 
 Just like String, other collections can be sliced the same way. Here we have discussed all the ways we could slice a collection. Try using the slicing with string and list on your own as well.
+
+<br>
+
+**Strings are Immutable**
+<br>Strings are immutable in Python just like in c# or Java programming language.
+<br>
+`text="tutorial"`<br>
+`text[0]="T" `&nbsp;&nbsp;# this will give error as we cannot change strings. Rather we can assign a new string to this variable text <br>
+`text ="Tutorial" `&nbsp;&nbsp; # this is possible<br>
+`text= text.replace("t","T")  `&nbsp;&nbsp; # replace function which used old string and produces new string and returns it. this is possible <br>
+ 
