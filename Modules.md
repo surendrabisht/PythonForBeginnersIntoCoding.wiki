@@ -1,0 +1,9 @@
+<p><strong>Modules</strong> are pieces of code already written earlier which can be used in your program to reuse the logic <br />written in that file.</p>
+<p>Every python file is in itself is a module. When someone wants to use the logic written in this file, this file is a module for that file.We can import the functions/classes from module using:</p>
+<strong>import &lt;modulename&gt;&nbsp;</strong><br>or<br><strong>from &lt;modulename&gt; import &lt;functionName&gt;&nbsp;</strong><br>or<br><strong>from &lt;modulename&gt; import &lt;functionName&gt; as &lt;aliasName&gt;</strong><br />
+<br><p>and then call the function as :</p><br /><strong>&lt;modulename&gt;.&lt;functionName&gt;()&nbsp;</strong><br>or<br><strong>&lt;functionName&gt;()&nbsp;</strong><br>or<br><strong>&lt;aliasName&gt;()</strong>
+<p><br /><strong>sys.path</strong> refers to your Python&rsquo;s system path. This is the list of<br />directories that Python goes through to search for modules and files or your current directory.</p>
+<p>To add your python modules to sys.path, so you can import them easily using below code .<br />import sys<br />if 'drive:\\yourModulesFolder' not in sys.path:<br />sys.path.append('drive:\\yourModulesFolder')</p>
+<p><strong>3 types of Modules</strong><br />&nbsp; &nbsp; 1. written by own<br />&nbsp; &nbsp; 2. Standard Library: libraries pre-installed from Python.<br />&nbsp; &nbsp; 3. External third- party libraries</p>
+<p><br />Many Third-party python modules are stored on the Python Package Index.<br />PyPi.<br />To install these applications,pip command can be used which is provided <br />by default with modern distribution of Python.</p>
+<p>-&gt;<strong> pip install &lt;libraryname&gt;</strong></p>
