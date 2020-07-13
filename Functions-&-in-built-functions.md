@@ -28,9 +28,22 @@ Some in-built functions are :
 * dir() -This function will return all the properties and methods, even built-in properties which are default for all object. Basically will get information about the object's functions.
 * help - Get documentation of modules, functions, classes, keywords .
 * range() -function that allows user to generate a series of numbers within a given range. 
+* Print() - print function to print message.
+<br>
+<p>
+In Python 3.x, the print function has an optional end parameter that is what it prints at the end of the given string.
+By default it's a newline character, so equivalent to this:
+</p>
+`**print("Hello, ", end="\n")**`<br>
+`**print("World!")**`<br>
+# Hello,<br>
+# World!<br>
+<br>
+`**print("Hello, ", end="")**`<br>
+`**print("World!")**`<br>
+`# Hello, World!`<br>
 
-
-Function as parameters to functions:
+### Function as parameters to functions:
 
 a variable can also point to function. Every function has an address in memory. Want to check? <br>
 `print(function_name)` will give address.
