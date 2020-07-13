@@ -3,12 +3,12 @@
 <br>
 `def power(no, value=2):` <br>
 &nbsp;&nbsp;`return no**2;`<br>
-<br><br>	
+<br>	
 `power(9)`<br>
 `power(9,3)`<br>
 
 **args :**  
-<br>single star operator .consider values as tuple. <br>
+<br>single star operator. Consider values as tuple. <br>
 `def func(*argv):` <br>
 &nbsp;&nbsp;`for arg in argv:`  <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`print(arg)` <br>
