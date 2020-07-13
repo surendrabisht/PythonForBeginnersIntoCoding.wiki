@@ -14,22 +14,23 @@ implements two methods, iter() and next().
 def gen(n):
 
 
-
+***
 
 ### List Comprehension:
- A list comprehension creates a new list by applying an expression to each element of an iterable. The most basic
-form is:
+ A list comprehension creates a new list by applying an expression to each element of an iterable. <br>
+<br>
+ **The most basic form is:**
 <br>
 `[ <expression> for <element> in <iterable> ]`
 <br><br>Ex.
 `squares = [x * x for x in (1, 2, 3, 4)]`
 
-### When using if/else together use them before the loop
+**When using if/else together use them before the loop** <br>
 `[x if condition else x.upper()  for x in 'apple']`<br>
 <br>
-### Double Iteration
+**Double Iteration**<br>
 `[str(x) for i in range(3) for x in foo(i)]`
 <br>
 
-### Conditional List Comprehensions
+**Conditional List Comprehensions**<br>
 `[<expression> for <element> in <iterable> if <condition>]`
