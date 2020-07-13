@@ -30,18 +30,19 @@ Some in-built functions are :
 * range() -function that allows user to generate a series of numbers within a given range. 
 * Print() - print function to print message.
 <br>
-<p>
+
 In Python 3.x, the print function has an optional end parameter that is what it prints at the end of the given string.
 By default it's a newline character, so equivalent to this:
-</p>
-`**print("Hello, ", end="\n")**`<br>
-`**print("World!")**`<br>
-# Hello,<br>
-# World!<br>
+
+
+`print("Hello, ", end="\n")`<br>
+`print("World!")`<br>
+ Hello,<br>
+ World!<br>
 <br>
-`**print("Hello, ", end="")**`<br>
-`**print("World!")**`<br>
-`# Hello, World!`<br>
+`print("Hello, ", end="")`<br>
+`print("World!")`<br>
+ Hello, World!<br>
 
 ### Function as parameters to functions:
 
