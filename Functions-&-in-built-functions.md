@@ -46,6 +46,8 @@ Ex. <br>
 <br>
       &nbsp;&nbsp;`variable = func`&nbsp;&nbsp;#variable has the logic of function now. All the code in the function is copied to the variable.
 
+<br><br> executing **del func** will delete the **func** function but calling **variable()** still works.
+
 One of the instances where function can passed to function can be
 <Br> -> In case you want user to give their custom logic for a part of code in functions you created, so that their code runs as part of your function defined, you can have this implemented.
 
