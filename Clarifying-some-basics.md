@@ -11,10 +11,11 @@ you must use nonlocal in a nested function.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`nonlocal num `  # without nonlocal keyword will not be able to access outside variable<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`num += 1`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`return num`<br>
-&nbsp;&nbsp;&nbsp;`return incrementer`<br>
+&nbsp;&nbsp;&nbsp;`return incrementer`
 
+
+**local:**
 <br>
-**local:**<br>
 variables inside functions are considered local if and only if they appear in the left side of an assignment<br>
 statement. function can read outside variable inside function.<br>
 
