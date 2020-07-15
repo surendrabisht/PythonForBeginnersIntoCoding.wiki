@@ -11,7 +11,8 @@ Function can have any combination of these characteristics i.e. can have 1,2,3 a
 2. function can give output .These functions return values to the caller so that caller can use this calculated value from the function further.
 3. function can process something inside and don't give any output. These functions just do action.
 
-
+Every function has an address in memory. Want to check? <br>
+`print(function_name)` will give address.
 ***
 ### Function parameters and arguments
 
@@ -33,10 +34,10 @@ Some in-built functions are :
 
 ### Function as parameters to functions:
 
-a variable can also point to function. Every function has an address in memory. Want to check? <br>
-`print(function_name)` will give address.
+a variable can also be assigned a function. all the logic written is function is copied to the variable and when you call this variable
+same logic can be called.
 <br>
-Now variable points to this address. Can be said as variable is a function pointer. Just like Delegates in c# language.
+ This variable will have separate copy of the logic and will not refer to the function address as reference. This means change in function later will not be reflected to the logic this variable has.
 <br>
 
 One of the instances where function can passed to function can be
