@@ -36,9 +36,14 @@ Some in-built functions are :
 
 a variable can also be assigned a function. all the logic written is function is copied to the variable and when you call this variable
 same logic can be called.
-<br>
+<br><br>
  This variable will have separate copy of the logic and will not refer to the function address as reference. This means change in function later will not be reflected to the logic this variable has.
 <br>
+Ex. <br>
+     &nbsp;&nbsp;`def func():`<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;`some logic here`
+     <br>
+      &nbsp;&nbsp;`variable = func`
 
 One of the instances where function can passed to function can be
 <Br> -> In case you want user to give their custom logic for a part of code in functions you created, so that their code runs as part of your function defined, you can have this implemented.
