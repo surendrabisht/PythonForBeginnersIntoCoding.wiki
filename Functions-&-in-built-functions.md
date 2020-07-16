@@ -14,6 +14,10 @@ Function can have any combination of these characteristics i.e. can have 1,2,3 a
 Every function has an address in memory. Want to check? <br>
 `print(function_name)` will give address.
 ***
+
+### None keyword: 
+The None object is used to represent the absence of a value. When function has no return statement, it returns None .
+<br>
 ### Function parameters and arguments
 
 <br>
