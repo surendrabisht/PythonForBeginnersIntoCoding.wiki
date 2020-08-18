@@ -6,12 +6,12 @@ The nonlocal keyword adds a scope override to the inner scope.<br>
 you must use nonlocal in a nested function.<br>
 <br>
 `def counter():`<br>
-`num = 0`<br>
+&nbsp;&nbsp;`num = 0`<br>
 &nbsp;&nbsp;&nbsp;`def incrementer():`<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`nonlocal num `  # without nonlocal keyword will not be able to access outside variable<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`num += 1`<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`return num`<br>
-&nbsp;&nbsp;&nbsp;`return incrementer`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`nonlocal num `  # without nonlocal keyword will not be able to access outside variable<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`num += 1`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`return num`<br>
+&nbsp;&nbsp;`return incrementer`
 
 
 **local:**
