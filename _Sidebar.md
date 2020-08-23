@@ -16,3 +16,4 @@
 * [13. lambdas , map, filter and other concepts](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/wiki/Lambda,-map()-and-filter())
 * [14. args, kwargs an default parameters](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/wiki/Args-and-kwargs-in-Python)
 * [15. Functional Programming](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/wiki/Functional-Programming)
+* [16. OOPs](https://github.com/surendrabisht/PythonForBeginnersIntoCoding/wiki/OOPs-in-Python)
