@@ -30,11 +30,12 @@ data is stored.
 It is the software which is a text editor to help us write code, compile and run the application under one roof. It facilitates software development
 by giving suggestions, highlighting syntactic errors and easy formatting shortcuts and even help us debug the code line by line. So helps us in various ways.
 
-For python, some famous IDE are : 
+For python, some famous IDE/Code Editors are : 
 * IDLE is inbuilt IDE provided by  python community. 
 * Microsoft Visual Code
 * Pycharm
-* Jupyter
+* Sublime Text
+* Jupyter notebook
 
 ###  Compiler 
 
